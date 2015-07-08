@@ -1,0 +1,1 @@
+Square is a project made under the graphical programming language developed by MIT, [Scratch](https://scratch.mit.edu).
